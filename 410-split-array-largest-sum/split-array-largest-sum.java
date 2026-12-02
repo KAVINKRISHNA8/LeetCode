@@ -11,7 +11,7 @@ class Solution {
             int c = 1;
             int kk = 0;
 
-        for (int num : nums) {
+        for (int num : nums) { 
             if (kk + num > mid) {
                 c++;
                 kk = num;
@@ -19,20 +19,167 @@ class Solution {
                 kk += num;
             }
         }
-
-    
-
-            if (c <= k) {
+                    if (c <=k) {
                 tc = mid;
             } else {
-                s = mid + 1;
+                s=mid +1;
             }
         }
 
         return s;
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         
         
-        
+                                                                                                                         
+                                                                                                                          
+                                                                                                                           
+                                                                                                                            
+                                                                                                                             
+                                                                                                                              
+                                                                                                                               
+                                                                                                                                
+                                                                                                                                 
+                                                                                                                                  
+                                                                                                                                   
+                                                                                                                                    
+                                                                                                                                     
+                                                                                                                                      
+                                                                                                                                       
+                                                                                                                                        
+                                                                                                                                         
+                                                                                                                                          
+                                                                                                                                           
+                                                                                                                                            
+                                                                                                                                             
+                                                                                                                                              
+                                                                                                                                               
+                                                                                                                                                
+                                                                                                                                                 
+
+                                                                                                                                                   
+                                                                                                                                                    
+                                                                                                                                                     
+                                                                                                                                                      
     
 }
